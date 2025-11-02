@@ -1,0 +1,46 @@
+{
+  "products": [
+    {
+      "Id": "1001",
+      "name": "SHIRT",
+      "category": "WESTERN",
+      "price": "1200",
+      "id": "63d2"
+    },
+    {
+      "Id": "1004",
+      "name": "Salwar",
+      "category": "Classic",
+      "price": "1300",
+      "id": "7cb4"
+    },
+    {
+      "Id": "1200",
+      "name": "SAREE",
+      "category": "Party Wear",
+      "price": "1450",
+      "id": "4d6f"
+    },
+    {
+      "id": "a6e2",
+      "Id": "1123",
+      "name": "Crop top",
+      "category": "western",
+      "price": "599"
+    },
+    {
+      "Id": "1116",
+      "name": "FORMAL SHIRT",
+      "category": "Formal Wear",
+      "price": "899",
+      "id": "8ded"
+    },
+    {
+      "Id": "1151",
+      "name": "JACKET",
+      "category": "winter wear",
+      "price": "3200",
+      "id": "0986"
+    }
+  ]
+}
